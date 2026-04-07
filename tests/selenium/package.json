@@ -1,0 +1,8 @@
+{
+  "name": "startup-idea-analyser-selenium-tests",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node homepage.test.js"
+  }
+}
